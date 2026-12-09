@@ -42,7 +42,7 @@ section{padding-block:clamp(56px,8vw,104px)}
 .hdr{position:sticky;top:0;z-index:50;height:64px;background:var(--air);border-bottom:1px solid var(--g)}
 .hdr .wrap{height:100%;display:flex;align-items:center;gap:18px}
 .hdr img{height:30px;width:auto}
-.hdr .x{font-weight:600;font-size:15px;padding-left:16px;border-left:1px solid var(--band)}
+.hdr .x{line-height:1.2;font-weight:600;font-size:15px;padding-left:16px;border-left:1px solid var(--band)}
 .nav{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:15px}
 .nav a{text-decoration:none}.nav a:hover{text-decoration:underline}
 @media(max-width:820px){.nav{display:none}}
@@ -74,7 +74,8 @@ section{padding-block:clamp(56px,8vw,104px)}
 @media(max-width:820px){.ch{grid-template-columns:1fr}.ch .h{display:none}.ch .n{padding-top:28px;color:var(--e)}.ch>div{border-bottom:0;padding:6px 0}.ch>div[data-l]::before{content:attr(data-l) ": ";font-weight:600}}
 /* timeline */
 .tl{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.tl .card{border-top:6px solid var(--e)}
+.tl .card{border-top:6px solid var(--perf)}
+.src{font-size:14px;margin-top:18px}
 .tl .w{font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--stone)}
 /* mix bars */
 .mix li{display:grid;grid-template-columns:130px 1fr 52px;align-items:center;gap:14px;padding:10px 0}
@@ -82,7 +83,7 @@ section{padding-block:clamp(56px,8vw,104px)}
 .bar i{display:block;height:100%;background:var(--e);border-radius:99px}
 /* price */
 .price{font:400 clamp(64px,10vw,120px)/1 var(--display);letter-spacing:-.04em;color:var(--e)}
-.price small{font:500 20px var(--body);color:#cfcfc4;letter-spacing:0}
+.price small{display:inline-block;white-space:nowrap;font:500 20px/1.2 var(--body);color:#cfcfc4;letter-spacing:0}
 /* clients */
 .cli{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
 .cli .card h3{font-size:34px}
@@ -100,7 +101,7 @@ footer img{height:28px;width:auto}
   <img src="p/img/revup-for-light-bg.webp" alt="RevUp Agency Group" width="120" height="30">
   <span class="x">× Star Sailors League</span>
   <nav class="nav" aria-label="Secciones">
-    <a href="#canales">Canales</a><a href="#inversion">Inversión</a><a href="#nosotros">Nosotros</a>
+    <a href="#canales">Canales</a><a href="#plan">Primeros 90 días</a><a href="#inversion">Inversión</a><a href="#nosotros">Nosotros</a>
   </nav>
   <a class="lang" href="en/" lang="en">EN</a>
 </div></header>
@@ -109,17 +110,18 @@ footer img{height:28px;width:auto}
 <section class="hero"><div class="wrap">
   <p class="kick">Propuesta para World of Sailors · SSL</p>
   <h1>La Copa del Mundo de la vela merece <span class="t">una audiencia mundial.</span></h1>
-  <p class="sub">Un plan de publicidad paga en <b>TikTok, YouTube, Instagram y Google</b> para que la SSL gane viewers, alcance y seguidores en todo el planeta. Un solo equipo lo maneja todo, de principio a fin.</p>
+  <p class="sub">Río 2026 les deja las regatas, las historias y el material. Este plan de publicidad paga en <b>TikTok, YouTube, Instagram y Google</b> convierte ese impulso en espectadores y seguidores para 2027.</p>
   <div class="ctas">
     <a class="btn" href="#canales">Ver los canales</a>
     <a class="btn o" href="#inversion">Ver la inversión</a>
   </div>
   <div class="stats">
-    <div><b>4</b><span class="mut">plataformas, una sola estrategia</span></div>
-    <div><b>66</b><span class="mut">naciones en la Gold Cup = 66 audiencias locales</span></div>
-    <div><b>24/7</b><span class="mut">campañas activas, en todos los husos horarios</span></div>
-    <div><b>1</b><span class="mut">agencia en EE.UU., una sola factura</span></div>
+    <div><b>104K</b><span class="mut">suscriptores en YouTube</span></div>
+    <div><b>15.8K</b><span class="mut">seguidores en Instagram</span></div>
+    <div><b>3.4K</b><span class="mut">seguidores en TikTok (@sslgoldcup)</span></div>
+    <div><b>66</b><span class="mut">naciones en la Gold Cup 2026, con clasificatorias</span></div>
   </div>
+  <p class="mut src">Sus números públicos al 9 de diciembre de 2026. Instagram: @starsailorsleague.</p>
 </div></section>
 
 <section class="dark" id="canales"><div class="wrap">
@@ -127,16 +129,27 @@ footer img{height:28px;width:auto}
   <h2 class="h2">Cada plataforma <span class="t">con un trabajo claro.</span></h2>
   <div class="ch" style="margin-top:44px">
     <div class="h">Canal</div><div class="h">Objetivo</div><div class="h">Qué hacemos</div><div class="h">Cómo lo medimos</div>
-    <div class="n">TikTok</div><div data-l="Objetivo">Lanzar la cuenta y crecer rápido en seguidores.</div><div data-l="Qué hacemos">Spark Ads sobre los clips con mejor retención. Campañas de seguidores por país.</div><div data-l="Medición">Seguidores nuevos, costo por seguidor, vistas de 6 segundos.</div>
+    <div class="n">TikTok</div><div data-l="Objetivo">Escalar @sslgoldcup. Un clip ya tiene 64.9K vistas en una cuenta de 3.4K seguidores.</div><div data-l="Qué hacemos">Spark Ads sobre los clips de Río con mejor retención. Campañas de seguidores por país.</div><div data-l="Medición">Seguidores nuevos, costo por seguidor, vistas de 6 segundos.</div>
     <div class="n">YouTube</div><div data-l="Objetivo">Más horas vistas y suscriptores.</div><div data-l="Qué hacemos">Anuncios in-feed y Shorts que llevan a regatas y resúmenes. Campañas de vistas antes de cada evento.</div><div data-l="Medición">Vistas, tiempo de visualización, suscriptores, costo por vista.</div>
     <div class="n">Instagram</div><div data-l="Objetivo">Comunidad y hinchas por nación.</div><div data-l="Qué hacemos">Reels con pauta, historias en vivo durante eventos, campañas de perfil por país.</div><div data-l="Medición">Alcance, seguidores, interacción, visitas al perfil.</div>
     <div class="n">Google</div><div data-l="Objetivo">Generar demanda: llegar a nuevas audiencias que aún no conocen la SSL.</div><div data-l="Qué hacemos">Campañas Demand Gen en YouTube, Discover y Gmail con video e imagen, por país e intereses deportivos.</div><div data-l="Medición">Alcance nuevo, vistas, visitas a worldofsailors.com, costo por resultado.</div>
   </div>
 </div></section>
 
+<section id="plan"><div class="wrap">
+  <div class="marker"><span>02</span><span>Primeros 90 días</span></div>
+  <h2 class="h2">De Río <span class="t">a la temporada 2027.</span></h2>
+  <p class="sub">Las metas de cada canal las definimos con ustedes en el mes 1, a partir de sus números reales.</p>
+  <div class="tl" style="margin-top:44px">
+    <div class="card"><p class="w">Mes 1</p><h3 style="margin-top:10px">Armar la base</h3><p>Cuentas publicitarias, medición y revisión del material de Río. Primeras campañas al aire y metas acordadas.</p></div>
+    <div class="card"><p class="w">Mes 2</p><h3 style="margin-top:10px">Probar por país</h3><p>Distintos clips, audiencias e idiomas en paralelo, para ver dónde cuesta menos ganar un hincha.</p></div>
+    <div class="card"><p class="w">Mes 3</p><h3 style="margin-top:10px">Escalar lo que funciona</h3><p>Más presupuesto para los países y clips ganadores. Cerramos con resultados y el plan para sus eventos de 2027.</p></div>
+  </div>
+</div></section>
+
 <section class="green" id="inversion"><div class="wrap">
-  <div class="marker"><span>02</span><span>Inversión</span></div>
-  <p class="price">$8,000 <small>USD / mes</small></p>
+  <div class="marker"><span>03</span><span>Inversión</span></div>
+  <p class="price">$8,000 <small>USD / mes, por gestión</small></p>
   <h2 class="h2" style="margin-top:18px;font-size:clamp(30px,4vw,48px)">Full management de publicidad paga, <span class="t">en todo el mundo.</span></h2>
   <div class="grid g2" style="margin-top:40px">
     <div class="card"><h3>Incluye</h3><ul class="list" style="margin-top:14px">
@@ -146,20 +159,20 @@ footer img{height:28px;width:auto}
       <li>Reunión mensual de resultados y gerente de cuenta dedicado.</li></ul></div>
     <div class="card"><h3>Cómo funciona</h3><ul class="list" style="margin-top:14px">
       <li>Facturamos desde Estados Unidos, en dólares.</li>
-      <li>El presupuesto de medios se paga directo a cada plataforma.</li>
+      <li>El presupuesto de medios va aparte. La SSL lo paga directo a cada plataforma.</li>
       <li>Las cuentas publicitarias son de la SSL, siempre.</li>
       <li>Arrancamos en 2 semanas desde la firma.</li></ul></div>
   </div>
 </div></section>
 
 <section id="nosotros"><div class="wrap">
-  <div class="marker"><span>03</span><span>Quiénes somos</span></div>
-  <h2 class="h2">Una agencia global, <span class="t">con base en Estados Unidos.</span></h2>
+  <div class="marker"><span>04</span><span>Quiénes somos</span></div>
+  <h2 class="h2">Una agencia en EE.UU., <span class="t">en inglés y en español.</span></h2>
   <p class="sub">RevUp Agency Group es una empresa registrada en EE.UU. Facturamos desde allá, hemos trabajado en Estados Unidos y Colombia y acompañamos a la SSL en todo el proceso: estrategia, ejecución y resultados.</p>
   <div class="cli" style="margin-top:44px">
     <div class="card"><p class="flag">Con base en</p><h3 style="margin-top:8px">Estados Unidos</h3><p class="mut">Empresa registrada en EE.UU. Facturamos desde allá, en dólares.</p></div>
     <div class="card"><p class="flag">Experiencia en</p><h3 style="margin-top:8px">EE.UU. y Colombia</h3><p class="mut">Hemos manejado campañas pagas en ambos mercados, en inglés y en español.</p></div>
-    <div class="card"><p class="flag">Cómo trabajamos</p><h3 style="margin-top:8px">Un solo equipo</h3><p class="mut">Estrategia, pauta, video y reportes bajo el mismo techo. Un contacto, una factura.</p></div>
+    <div class="card"><p class="flag">Cómo trabajamos</p><h3 style="margin-top:8px">Un solo equipo</h3><p class="mut">Estrategia, pauta y reportes bajo el mismo techo. Un contacto, una factura.</p></div>
   </div>
 </div></section>
 
@@ -167,7 +180,7 @@ footer img{height:28px;width:auto}
   <h2 class="h2">Llevemos la vela <span class="t">a millones de personas.</span></h2>
   <p class="sub">Agendemos 30 minutos para revisar el plan juntos y ajustarlo al calendario 2027 de la SSL.</p>
   <div class="ctas">
-    <a class="btn" href="mailto:info@revupagencygroup.com?subject=Propuesta%20SSL">Escribirnos</a>
+    <a class="btn" href="mailto:info@revupagencygroup.com?subject=Propuesta%20SSL%3A%20llamada%20de%2030%20minutos">Agendar 30 minutos</a>
     <a class="btn o" href="https://revupagencygroup.com">revupagencygroup.com</a>
   </div>
 </div></section>
