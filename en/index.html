@@ -66,23 +66,22 @@ section{padding-block:clamp(56px,8vw,104px)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:56px;border-top:1px solid var(--g);padding-top:26px}
 .stats b{display:block;font:400 40px/1 var(--display);letter-spacing:-.02em;margin-bottom:6px;font-weight:400}
-/* channels table */
-.ch{display:grid;grid-template-columns:170px 1fr 1fr 1fr;gap:0;border-top:1px solid rgba(255,255,255,.25)}
-.ch>div{padding:18px 16px 18px 0;border-bottom:1px solid rgba(255,255,255,.16)}
-.ch .h{font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#cfcfc4}
-.ch .n{font:400 24px/1.1 var(--display)}
-@media(max-width:820px){.ch{grid-template-columns:1fr}.ch .h{display:none}.ch .n{padding-top:28px;color:var(--e)}.ch>div{border-bottom:0;padding:6px 0}.ch>div[data-l]::before{content:attr(data-l) ": ";font-weight:600}}
+/* channels */
+.ch{display:grid;grid-template-columns:240px 1fr;border-top:1px solid rgba(255,255,255,.25)}
+.ch>div{padding:26px 16px 26px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.ch .n{font:400 28px/1.1 var(--display);color:var(--e)}
+.ch p{margin-top:8px;color:#cfcfc4}
+@media(max-width:820px){.ch{grid-template-columns:1fr}.ch .n{border-bottom:0;padding-bottom:0}.ch>div:not(.n){padding-top:10px}}
 /* timeline */
 .tl{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .tl .card{border-top:6px solid var(--perf)}
 .src{font-size:14px;margin-top:18px}
-.tl .w{font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--stone)}
 /* mix bars */
 .mix li{display:grid;grid-template-columns:130px 1fr 52px;align-items:center;gap:14px;padding:10px 0}
 .bar{height:14px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--e);border-radius:99px}
 /* price */
-.price{font:400 clamp(64px,10vw,120px)/1 var(--display);letter-spacing:-.04em;color:var(--e)}
+.price{font:400 clamp(64px,10vw,120px)/1 var(--display);letter-spacing:-.01em;color:var(--e)}
 .price small{display:inline-block;white-space:nowrap;font:500 20px/1.2 var(--body);color:#cfcfc4;letter-spacing:0}
 /* clients */
 .cli{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
@@ -101,7 +100,7 @@ footer img{height:28px;width:auto}
   <img src="../p/img/revup-for-light-bg.webp" alt="RevUp Agency Group" width="120" height="30">
   <span class="x">× Star Sailors League</span>
   <nav class="nav" aria-label="Sections">
-    <a href="#channels">Channels</a><a href="#plan">First 90 days</a><a href="#investment">Investment</a><a href="#about">About us</a>
+    <a href="#channels">What we can achieve</a><a href="#plan">2027</a><a href="#investment">Investment</a><a href="#about">About us</a>
   </nav>
   <a class="lang" href="../" lang="es">ES</a>
 </div></header>
@@ -112,7 +111,7 @@ footer img{height:28px;width:auto}
   <h1>The World Cup of sailing deserves <span class="t">a worldwide audience.</span></h1>
   <p class="sub">Rio 2026 leaves you with the races, the stories and the footage. This paid media plan across <b>TikTok, YouTube, Instagram and Google</b> turns that momentum into viewers and followers for 2027.</p>
   <div class="ctas">
-    <a class="btn" href="#channels">See the channels</a>
+    <a class="btn" href="#channels">See what we can achieve</a>
     <a class="btn o" href="#investment">See the investment</a>
   </div>
   <div class="stats">
@@ -125,32 +124,32 @@ footer img{height:28px;width:auto}
 </div></section>
 
 <section class="dark" id="channels"><div class="wrap">
-  <div class="marker"><span>01</span><span>Channel by channel</span></div>
-  <h2 class="h2">Every platform <span class="t">has a clear job.</span></h2>
+  <div class="marker"><span>01</span><span>What we can achieve</span></div>
+  <h2 class="h2">Four platforms, <span class="t">one bigger audience.</span></h2>
   <div class="ch" style="margin-top:44px">
-    <div class="h">Channel</div><div class="h">Goal</div><div class="h">What we do</div><div class="h">How we measure</div>
-    <div class="n">TikTok</div><div data-l="Goal">Scale @sslgoldcup. One clip already has 64.9K views on an account with 3.4K followers.</div><div data-l="What we do">Spark Ads on the Rio clips with the best retention. Follower campaigns by country.</div><div data-l="Measured by">New followers, cost per follower, 6-second views.</div>
-    <div class="n">YouTube</div><div data-l="Goal">More watch hours and subscribers.</div><div data-l="What we do">In-feed and Shorts ads that lead to races and highlights. View campaigns before each event.</div><div data-l="Measured by">Views, watch time, subscribers, cost per view.</div>
-    <div class="n">Instagram</div><div data-l="Goal">Community and fans by nation.</div><div data-l="What we do">Paid Reels, live stories during events, profile campaigns by country.</div><div data-l="Measured by">Reach, followers, engagement, profile visits.</div>
-    <div class="n">Google</div><div data-l="Goal">Generate demand: reach new audiences who don't know the SSL yet.</div><div data-l="What we do">Demand Gen campaigns on YouTube, Discover and Gmail with video and image, by country and sports interests.</div><div data-l="Measured by">New reach, views, visits to worldofsailors.com, cost per result.</div>
+    <div class="n">TikTok</div><div><h3>A new generation of sailing fans.</h3><p>One of your clips already has 64.9K views on an account with 3.4K followers. The interest is there.</p></div>
+    <div class="n">YouTube</div><div><h3>More people watching your races.</h3><p>A larger audience for every event, and more fans who stay after the finish line.</p></div>
+    <div class="n">Instagram</div><div><h3>A community in every nation.</h3><p>Fans who follow their team, share it and come back for the next event.</p></div>
+    <div class="n">Google</div><div><h3>New audiences who discover the SSL.</h3><p>Sports fans around the world who do not know you yet, but should.</p></div>
   </div>
 </div></section>
 
 <section id="plan"><div class="wrap">
-  <div class="marker"><span>02</span><span>First 90 days</span></div>
+  <div class="marker"><span>02</span><span>The opportunity</span></div>
   <h2 class="h2">From Rio <span class="t">to the 2027 season.</span></h2>
-  <p class="sub">We set the targets for each channel with you in month 1, starting from your real numbers.</p>
+  <p class="sub">Rio has the attention of the sailing world. The opportunity is to keep it and make it grow.</p>
   <div class="tl" style="margin-top:44px">
-    <div class="card"><p class="w">Month 1</p><h3 style="margin-top:10px">Set the base</h3><p>Ad accounts, tracking and a review of the Rio footage. First campaigns live and targets agreed.</p></div>
-    <div class="card"><p class="w">Month 2</p><h3 style="margin-top:10px">Test by country</h3><p>Different clips, audiences and languages side by side, to see where a new fan costs less.</p></div>
-    <div class="card"><p class="w">Month 3</p><h3 style="margin-top:10px">Scale what works</h3><p>More budget for the winning countries and clips. We close with results and the plan for your 2027 events.</p></div>
+    <div class="card"><h3>Fans all year round</h3><p>An audience that stays with the SSL between events, not only during the Gold Cup.</p></div>
+    <div class="card"><h3>Bigger events</h3><p>Every 2027 event starts with more people already waiting to watch it.</p></div>
+    <div class="card"><h3>More value for sponsors</h3><p>A larger, more global audience makes the SSL more attractive to brands.</p></div>
   </div>
 </div></section>
 
 <section class="green" id="investment"><div class="wrap">
   <div class="marker"><span>03</span><span>Investment</span></div>
-  <p class="price">$8,000 <small>USD / month, management fee</small></p>
+  <p class="price">$7,990 <small>USD / month</small></p>
   <h2 class="h2" style="margin-top:18px;font-size:clamp(30px,4vw,48px)">Full management of paid media, <span class="t">worldwide.</span></h2>
+  <p class="sub"><b>Ad spend is not included.</b> The SSL pays it separately, directly to each platform.</p>
   <div class="grid g2" style="margin-top:40px">
     <div class="card"><h3>Included</h3><ul class="list" style="margin-top:14px">
       <li>Strategy and management of Instagram, TikTok, Google and YouTube.</li>
@@ -159,7 +158,6 @@ footer img{height:28px;width:auto}
       <li>Monthly results meeting and a dedicated account manager.</li></ul></div>
     <div class="card"><h3>How it works</h3><ul class="list" style="margin-top:14px">
       <li>We invoice from the United States, in US dollars.</li>
-      <li>Media budget is separate. The SSL pays it directly to each platform.</li>
       <li>The ad accounts always belong to the SSL.</li>
       <li>We start within 2 weeks of signing.</li></ul></div>
   </div>
